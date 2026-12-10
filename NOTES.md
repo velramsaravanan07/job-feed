@@ -7,4 +7,4 @@
 - Ran `pytest -q` locally: 6 passed (3 original, 3 mine).
 - Threw away: separate utm-stripping for URLs (company+title+city already catches it) and fuzzy title matching (too risky for hidden tests).
 - Judgement call: dedupe uses the NORMALIZED city, so Bangalore/Bengaluru duplicates merge (325 -> 231 posts, 164 fresher). Easy to revert.
-- Could not do: [deploy status: "Deployed at <URL>" or "not deployed, ran out of time"].
+- Deployed on Render free tier: https://job-feed-2s1b.onrender.com/jobs?city=Pune&q=analyst (first request can take about a minute to wake up). Not done: frontend track, auth, pagination.
